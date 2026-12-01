@@ -16,6 +16,7 @@ git submodule update --init --depth 1 fastlane/store-assets
 - `screenshots/en-US/`: App Store screenshots (fastlane `deliver`).
 - `metadata/android/en-US/images/`: Google Play screenshots, icon and feature graphic (fastlane `supply`).
 - `app-store-assets/`: product page and search creatives.
+- `marketing/`: README banner, social card, Stripe plan images and the CLI encryption diagram.
 
 ## Updating
 
